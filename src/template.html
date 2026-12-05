@@ -140,6 +140,8 @@ footer{color:var(--ink2);font-size:12px;margin:26px 4px 0;line-height:1.7}
   <h2 style="margin-top:6px">تقويم المحتوى</h2><p class="sub">دوس على أي يوم تشوف اللي فيه</p>
   <div class="card"><div class="calh"><button class="btn" id="cprev">→ السابق</button><b id="cmon"></b><button class="btn" id="cnext">التالي ←</button></div><div class="cal" id="cal"></div>
    <div class="klg"><span><i style="--c:var(--navy)"></i>اتنشر</span><span><i style="--c:var(--good)"></i>متجدول</span><span><i class="dr"></i>مسودة قديمة</span><span><i style="--c:var(--warn)"></i>مستني موافقتك</span><span>▨ يوم فاضي جاي</span></div><div id="cday" style="margin-top:12px"></div></div>
+  <h2>مطلوب تصويره</h2><p class="sub">لو قدرت. بتظهر كمان جوه كاميرا المحل، تدوس عليها وتصوّر.</p>
+  <div class="card"><ul class="list" id="shots"></ul><div class="bts" style="margin-top:10px"><a class="btn go" href="../islam-camera/" target="_blank" rel="noopener">افتح كاميرا المحل</a></div></div>
   <h2>خطة الأسبوع</h2><p class="sub">كل يوم ليه خط شغل</p>
   <div class="card scroll"><table id="week"></table></div>
   <h2>شكل الفيديو على كل منصة</h2><p class="sub">نفس الفكرة، بس كل منصة ليها قالبها</p>
@@ -153,7 +155,7 @@ footer{color:var(--ink2);font-size:12px;margin:26px 4px 0;line-height:1.7}
   <h2 style="margin-top:6px">لقطات مكن جاهزة</h2><p class="sub" id="st-sub"></p>
   <div class="chips" id="st-chips"></div><div class="sgrid" id="st-grid"></div>
   <div class="cols">
-    <div><h2>شغلك الحقيقي</h2><p class="sub">الفيديوهات اللي بعتها، وهي الأساس</p><div class="card"><ul class="list" id="real"></ul></div></div>
+    <div><h2>شغلك الحقيقي</h2><p class="sub">اللي بعته في الشات واللي متصوّر بكاميرا المحل. من غير صور هنا لأن عليه بيانات عملاء.</p><div class="card"><ul class="list" id="real"></ul></div></div>
     <div><h2>أصول متولّدة</h2><p class="sub">بتتعاد استخدامها</p><div class="card"><ul class="list" id="gen"></ul></div>
       <h2>الأدوات</h2><p class="sub">اللي الشغل ماشي عليها</p><div class="card"><ul class="list" id="tools"></ul></div></div>
   </div>
@@ -243,6 +245,7 @@ $('drafts').innerHTML=D.drafts.map(d=>`<li><span>${esc(d[1])}</span><b>${dstr(d[
 $('week').innerHTML='<tr><th>اليوم</th><th>الخط</th><th>أمثلة</th></tr>'+D.week.map(w=>`<tr><td><b>${w[0]}</b></td><td>${w[1]}</td><td style="color:var(--ink2)">${w[2]}</td></tr>`).join('');
 $('formats').innerHTML='<tr><th>المنصة</th><th>شكل الفيديو</th><th>المدة</th><th>ليه</th></tr>'+D.formats.map(f=>`<tr><td style="white-space:nowrap"><i class="sw" style="--c:var(--${f[0]})"></i> <b>${f[1]}</b></td><td>${f[2]}</td><td style="white-space:nowrap">${f[3]}</td><td style="color:var(--ink2)">${f[4]}</td></tr>`).join('');
 $('best').innerHTML='<tr><th>المنصة</th><th>أعلى ساعة</th><th>أحسن ساعة بعد الظهر</th><th>ملاحظة</th></tr>'+D.best.map(f=>`<tr><td style="white-space:nowrap"><i class="sw" style="--c:var(--${f[0]})"></i> <b>${f[1]}</b></td><td>${f[2]}</td><td><b>${f[3]}</b></td><td style="color:var(--ink2)">${f[4]}</td></tr>`).join('');
+$('shots').innerHTML=(D.shots||[]).length?D.shots.map(x=>`<li><span>${esc(x.what)}<br><small style="color:var(--ink2)">${esc(x.how||'')}</small></span><b>${x.secs||6} ث</b></li>`).join(''):'<li><span>مفيش لقطات مطلوبة دلوقتي.</span></li>';
 $('rules').innerHTML=D.rules.map(r=>`<li><span>${esc(r)}</span></li>`).join('');
 const li=a=>a.map(x=>Array.isArray(x)?`<li><span>${esc(x[0])}</span><b class="num">${typeof x[1]=='number'?x[1]:''}</b></li>`:`<li><span>${esc(x)}</span></li>`).join('');
 $('real').innerHTML=li(D.real);$('gen').innerHTML=li(D.gen);
