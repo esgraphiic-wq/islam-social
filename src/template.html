@@ -123,6 +123,8 @@ footer{color:var(--ink2);font-size:12px;margin:26px 4px 0;line-height:1.7}
   <div class="card" id="days"></div>
   <h2>فيديوهات جابت عملاء</h2><p class="sub">من اللي سجّلته بزرار "جالي عميل"</p>
   <div class="card" id="leadsum"></div>
+  <h2>طلبات من رابط الكتالوج</h2><p class="sub">كل ضغطة «عاوز زي ده» في صفحة الكتالوج اللي بتبعتها للعملاء</p>
+  <div class="card" id="catleads"></div>
 </section>
 <section id="s-ok" class="sec">
   <h2 style="margin-top:6px">مستني موافقتك</h2><p class="sub">الفيديو مش بينزل غير لما توافق</p>
@@ -142,6 +144,8 @@ footer{color:var(--ink2);font-size:12px;margin:26px 4px 0;line-height:1.7}
    <div class="klg"><span><i style="--c:var(--navy)"></i>اتنشر</span><span><i style="--c:var(--good)"></i>متجدول</span><span><i class="dr"></i>مسودة قديمة</span><span><i style="--c:var(--warn)"></i>مستني موافقتك</span><span>▨ يوم فاضي جاي</span></div><div id="cday" style="margin-top:12px"></div></div>
   <h2>مطلوب تصويره</h2><p class="sub">لو قدرت. بتظهر كمان جوه كاميرا المحل، تدوس عليها وتصوّر.</p>
   <div class="card"><ul class="list" id="shots"></ul><div class="bts" style="margin-top:10px"><a class="btn go" href="../islam-camera/" target="_blank" rel="noopener">افتح كاميرا المحل</a></div></div>
+  <h2>الكتالوج ومادة الكاروسيل</h2><p class="sub">الصور اللي معلّم عليها 🌐 في كاميرا المحل: بتظهر للعميل، وجاهزة لكاروسيل الأسبوع</p>
+  <div class="card"><div id="catsum"></div><div class="bts" style="margin-top:10px"><a class="btn go" href="../islam-camera/catalog/" target="_blank" rel="noopener">افتح كتالوج العملاء</a></div></div>
   <h2>خطة الأسبوع</h2><p class="sub">كل يوم ليه خط شغل</p>
   <div class="card scroll"><table id="week"></table></div>
   <h2>شكل الفيديو على كل منصة</h2><p class="sub">نفس الفكرة، بس كل منصة ليها قالبها</p>
@@ -245,7 +249,12 @@ $('drafts').innerHTML=D.drafts.map(d=>`<li><span>${esc(d[1])}</span><b>${dstr(d[
 $('week').innerHTML='<tr><th>اليوم</th><th>الخط</th><th>أمثلة</th></tr>'+D.week.map(w=>`<tr><td><b>${w[0]}</b></td><td>${w[1]}</td><td style="color:var(--ink2)">${w[2]}</td></tr>`).join('');
 $('formats').innerHTML='<tr><th>المنصة</th><th>شكل الفيديو</th><th>المدة</th><th>ليه</th></tr>'+D.formats.map(f=>`<tr><td style="white-space:nowrap"><i class="sw" style="--c:var(--${f[0]})"></i> <b>${f[1]}</b></td><td>${f[2]}</td><td style="white-space:nowrap">${f[3]}</td><td style="color:var(--ink2)">${f[4]}</td></tr>`).join('');
 $('best').innerHTML='<tr><th>المنصة</th><th>أعلى ساعة</th><th>أحسن ساعة بعد الظهر</th><th>ملاحظة</th></tr>'+D.best.map(f=>`<tr><td style="white-space:nowrap"><i class="sw" style="--c:var(--${f[0]})"></i> <b>${f[1]}</b></td><td>${f[2]}</td><td><b>${f[3]}</b></td><td style="color:var(--ink2)">${f[4]}</td></tr>`).join('');
-$('shots').innerHTML=(D.shots||[]).length?D.shots.map(x=>`<li><span>${esc(x.what)}<br><small style="color:var(--ink2)">${esc(x.how||'')}</small></span><b>${x.secs||6} ث</b></li>`).join(''):'<li><span>مفيش لقطات مطلوبة دلوقتي.</span></li>';
+$('shots').innerHTML=(D.shots||[]).length?D.shots.map(x=>`<li><span>${esc(x.what)}<br><small style="color:var(--ink2)">${esc(x.how||'')}${x.tip?'<br>💡 '+esc(x.tip):''}</small></span><b>${x.secs||6} ث</b></li>`).join(''):'<li><span>مفيش لقطات مطلوبة دلوقتي.</span></li>';
+// الكتالوج: مادة الكاروسيل + طلبات «عاوز زي ده»
+(function(){const C=D.catalog||{},S=C.sections||[],L=C.leads||[],pub=S.reduce((a,x)=>a+(x.pub||0),0),tot=S.reduce((a,x)=>a+(x.total||0),0);
+ $('catsum').innerHTML=S.length?`<table><tr><th>القسم</th><th class="n">الصور</th><th class="n">🌐 للعرض</th></tr>${S.map(x=>`<tr><td>${esc(x.name)}${(x.titles||[]).length?`<br><small style="color:var(--ink2)">${esc(x.titles.slice(0,4).join('، '))}</small>`:''}</td><td class="n num">${x.total||0}</td><td class="n num"><b>${x.pub||0}</b></td></tr>`).join('')}</table><p style="font-size:12.5px;color:var(--ink2);margin:10px 0 0">${pub?`${pub} صورة جاهزة للعرض والكاروسيل من ${tot}.`:`فيه ${tot} صورة في الكتالوج ولسه مفيش ولا واحدة معلّم عليها 🌐. افتح الصورة في كاميرا المحل ← «البيانات والعرض».`}${C.updated?' آخر قراءة: '+esc(C.updated):''}</p>`:'<div class="empty"><b>الكتالوج لسه فاضي</b>حط صور من «المعرض» في كاميرا المحل.</div>';
+ const n=L.reduce((a,x)=>a+(x.n||0),0);
+ $('catleads').innerHTML=n?`<table><tr><th>المنتج</th><th>القسم</th><th class="n">ضغطات</th></tr>${L.map(x=>`<tr><td>${esc(x.t||'منتج')}</td><td>${esc(x.c||'')}</td><td class="n num"><b>${x.n}</b></td></tr>`).join('')}</table><p style="font-size:12.5px;color:var(--ink2);margin:10px 0 0">الشهر ده: ${n} ضغطة. الضغطة معناها إن العميل فتح الواتساب على المنتج ده، مش إنه اشترى.</p>`:'<div class="empty"><b>لسه مفيش ضغطات</b>ابعت رابط الكتالوج للعملاء أو حطه في البايو، وأي حد يدوس «عاوز زي ده» هيتسجّل هنا.</div>';})();
 $('rules').innerHTML=D.rules.map(r=>`<li><span>${esc(r)}</span></li>`).join('');
 const li=a=>a.map(x=>Array.isArray(x)?`<li><span>${esc(x[0])}</span><b class="num">${typeof x[1]=='number'?x[1]:''}</b></li>`:`<li><span>${esc(x)}</span></li>`).join('');
 $('real').innerHTML=li(D.real);$('gen').innerHTML=li(D.gen);
