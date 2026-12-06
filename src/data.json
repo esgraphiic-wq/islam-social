@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 07:45",
+ "updated": "2026-12-06 07:45",
  "videos": [
   {
    "id": "jumaa",
@@ -9,20 +9,20 @@
    "line": "الجمعة",
    "dur": 25,
    "ig": {
-    "v": 126,
+    "v": 132,
     "l": 18,
     "c": 0,
     "s": 2,
     "aw": 2.7,
-    "r": 121,
-    "skip": 85.6,
+    "r": 125,
+    "skip": 84.4,
     "approx": false,
     "note": null,
     "u": "https://www.instagram.com/reel/DghPBTRtiSU/"
    },
    "fb": {
-    "v": 534,
-    "l": 10,
+    "v": 557,
+    "l": 11,
     "c": 0,
     "s": 0,
     "aw": 3.0,
@@ -67,19 +67,19 @@
    "line": "شركات وهدايا",
    "dur": 12,
    "ig": {
-    "v": 134,
-    "l": 0,
+    "v": 136,
+    "l": 1,
     "c": 0,
     "s": 0,
-    "aw": 6.3,
-    "r": 109,
-    "skip": 56.5,
+    "aw": 6.4,
+    "r": 111,
+    "skip": 56.0,
     "approx": false,
     "note": null,
     "u": "https://www.instagram.com/reel/Dgfh1MoRvMp/"
    },
    "fb": {
-    "v": 224,
+    "v": 226,
     "l": 1,
     "c": 0,
     "s": 0,
@@ -138,7 +138,7 @@
     "u": "https://www.instagram.com/reel/DgdP5TUSATQ/"
    },
    "fb": {
-    "v": 191,
+    "v": 192,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -186,7 +186,7 @@
     "u": "https://www.instagram.com/reel/Dgaltz3wheO/"
    },
    "fb": {
-    "v": 199,
+    "v": 201,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -244,7 +244,7 @@
     "u": "https://www.instagram.com/reel/DgYAflJCqjm/"
    },
    "fb": {
-    "v": 227,
+    "v": 228,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -302,7 +302,7 @@
     "u": "https://www.instagram.com/reel/DgS2_DVqOsn/"
    },
    "fb": {
-    "v": 194,
+    "v": 195,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -360,7 +360,7 @@
     "u": "https://www.instagram.com/reel/DgSiuVhKBII/"
    },
    "fb": {
-    "v": 97,
+    "v": 116,
     "l": 1,
     "c": 0,
     "s": 0,
@@ -418,7 +418,7 @@
     "u": "https://www.instagram.com/reel/DgQSgHPuKhJ/"
    },
    "fb": {
-    "v": 192,
+    "v": 193,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -476,7 +476,7 @@
     "u": "https://www.instagram.com/reel/DgUrcguh0Dy/"
    },
    "fb": {
-    "v": 143,
+    "v": 144,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -534,7 +534,7 @@
     "u": "https://www.instagram.com/reel/DgP2S_Cy1aN/"
    },
    "fb": {
-    "v": 731,
+    "v": 737,
     "l": 9,
     "c": 0,
     "s": 0,
@@ -592,7 +592,7 @@
     "u": "https://www.instagram.com/reel/DgSGpurhNFY/"
    },
    "fb": {
-    "v": 196,
+    "v": 197,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -650,7 +650,7 @@
     "u": "https://www.instagram.com/reel/DgMZQAZSTyj/"
    },
    "fb": {
-    "v": 204,
+    "v": 205,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -1414,6 +1414,13 @@
   },
   {
    "d": "2026-12-05",
+   "ig": 1,
+   "fb": 13,
+   "tk": 21,
+   "yt": 33
+  },
+  {
+   "d": "2026-12-06",
    "ig": 1,
    "fb": 13,
    "tk": 21,
