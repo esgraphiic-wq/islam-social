@@ -188,6 +188,8 @@ const gained=PK.reduce((s,k)=>s+D.follow[k].to-D.follow[k].from,0),TOP=[...V].so
 const AL=[],LASTV=[...V].sort((a,b)=>b.d<a.d?-1:1)[0];
 if(D.pending.length)AL.push(['warn','!',D.pending.length+' فيديو مستني موافقتك','افتح صفحة التعميد وشوفه.']);
 if(!D.scheduled.length&&!D.pending.length)AL.push(['crit','!','مفيش فيديو معتمد متجدول','آخر فيديو نزل: '+LASTV.t+' ('+dstr(LASTV.d)+').'+(D.next.length?' الجاي في الإنتاج: '+D.next[0][0]+'.':'')]);
+{const by={};V.forEach(v=>{if(v.p&&v.p!=='الجمعة'&&v.p!=='مناسبة')(by[v.p]=by[v.p]||[]).push(v)});Object.entries(by).filter(([k,l])=>l.length>1).forEach(([k,l])=>{l.sort((a,b)=>a.d<b.d?-1:1);AL.unshift(['crit','2×','مكرر: '+k+' نازل '+l.length+' مرات',l.map(v=>'«'+v.t+'» ('+dstr(v.d)+')').join(' و ')+'. امسح القديم أو قول إنه يفضل.'])})}
+(D.next||[]).forEach(n=>{const hit=[...new Set(V.map(v=>v.p).filter(k=>k&&k!=='الجمعة'&&k!=='مناسبة'&&(n[0]+' '+(n[1]||'')).includes(k)))];if(hit.length)AL.unshift(['crit','2×','الفيديو الجاي هيكرر: '+hit.join('، '),'«'+n[0]+'» منتجه نزل قبل كده. يتعمل بفكرة مختلفة تماماً أو يتلغي.'])});
 if(D.drafts.length)AL.push(['warn','!',D.drafts.length+' مسودات قديمة لسه على Metricool','بالاستايل المرفوض. امسحها علشان ما تتنشرش بالغلط. التفاصيل في صفحة الخطة.']);
 {const g=V.filter(v=>v.ig&&v.ig.skip!=null),k=g.length?Math.round(g.reduce((x,v)=>x+v.ig.skip,0)/g.length):0;if(D.follow.ig.to<50)AL.push(['warn','!','إنستجرام أضعف منصة',D.follow.ig.to+' متابع، وفي المتوسط '+k+'% بيقلبوا الفيديو في أول 3 ثواني.'])}
 $('alerts').innerHTML=AL.map(a=>`<div class="al" style="--c:var(--${a[0]})"><i>${a[1]}</i><div><b>${a[2]}</b><span>${a[3]}</span></div></div>`).join('');
