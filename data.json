@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 07:50",
+ "updated": "2026-12-23 07:45",
  "videos": [
   {
    "id": "n20261218ig24",
@@ -25,7 +25,7 @@
     "u": "https://www.instagram.com/reel/DhFR0VZSx5t/"
    },
    "fb": {
-    "v": 839,
+    "v": 842,
     "l": 15,
     "c": 0,
     "s": 0,
@@ -224,7 +224,7 @@
     "u": "https://www.instagram.com/reel/Dg2sMDqKgW2/"
    },
    "fb": {
-    "v": 239,
+    "v": 242,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -460,7 +460,7 @@
     "u": "https://www.instagram.com/reel/Dgfh1MoRvMp/"
    },
    "fb": {
-    "v": 235,
+    "v": 236,
     "l": 2,
     "c": 0,
     "s": 0,
@@ -745,7 +745,7 @@
     "u": "https://www.instagram.com/reel/DgSiuVhKBII/"
    },
    "fb": {
-    "v": 213,
+    "v": 215,
     "l": 1,
     "c": 0,
     "s": 0,
@@ -910,19 +910,19 @@
    "line": "مناسبات",
    "dur": 22,
    "ig": {
-    "v": 125,
+    "v": 128,
     "l": 10,
     "c": 0,
     "s": 0,
     "aw": 4.0,
-    "r": 115,
-    "skip": 70.8,
+    "r": 116,
+    "skip": 71.1,
     "approx": false,
     "note": null,
     "u": "https://www.instagram.com/reel/DgP2S_Cy1aN/"
    },
    "fb": {
-    "v": 764,
+    "v": 765,
     "l": 9,
     "c": 0,
     "s": 0,
@@ -2003,6 +2003,13 @@
   },
   {
    "d": "2026-12-22",
+   "ig": 1,
+   "fb": 36,
+   "tk": 29,
+   "yt": 66
+  },
+  {
+   "d": "2026-12-23",
    "ig": 1,
    "fb": 36,
    "tk": 29,
