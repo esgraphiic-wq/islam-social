@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 07:50",
+ "updated": "2026-12-28 07:50",
  "videos": [
   {
    "id": "n20261218ig24",
@@ -37,11 +37,11 @@
     "u": "https://www.facebook.com/reel/2400182557415730/"
    },
    "tk": {
-    "v": 383,
+    "v": 384,
     "l": 13,
     "c": 0,
     "s": 0,
-    "aw": 2.0,
+    "aw": 1.0,
     "r": 383,
     "skip": null,
     "approx": false,
@@ -75,7 +75,7 @@
     "u": "https://www.instagram.com/reel/DhDkDd3hAFl/"
    },
    "fb": {
-    "v": 174,
+    "v": 176,
     "l": 2,
     "c": 0,
     "s": 0,
@@ -87,12 +87,12 @@
     "u": "https://www.facebook.com/reel/2691471964625913/"
    },
    "tk": {
-    "v": 381,
+    "v": 384,
     "l": 11,
     "c": 0,
     "s": 0,
     "aw": 2.0,
-    "r": 380,
+    "r": 381,
     "skip": null,
     "approx": false,
     "note": null,
@@ -137,12 +137,12 @@
     "u": "https://www.facebook.com/reel/1259976496373248/"
    },
    "tk": {
-    "v": 367,
+    "v": 368,
     "l": 8,
     "c": 0,
     "s": 0,
     "aw": 2.0,
-    "r": 366,
+    "r": 367,
     "skip": null,
     "approx": false,
     "note": null,
@@ -187,7 +187,7 @@
     "u": "https://www.facebook.com/reel/2120145195305720/"
    },
    "tk": {
-    "v": 116,
+    "v": 117,
     "l": 5,
     "c": 0,
     "s": 0,
@@ -224,7 +224,7 @@
     "u": "https://www.instagram.com/reel/Dg2sMDqKgW2/"
    },
    "fb": {
-    "v": 245,
+    "v": 246,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -236,12 +236,12 @@
     "u": "https://www.facebook.com/reel/1909388450219805/"
    },
    "tk": {
-    "v": 188,
+    "v": 193,
     "l": 8,
     "c": 0,
     "s": 0,
     "aw": 1.0,
-    "r": 183,
+    "r": 186,
     "skip": null,
     "approx": false,
     "note": null,
@@ -356,7 +356,7 @@
     "u": "https://www.facebook.com/reel/1544349267756562/"
    },
    "tk": {
-    "v": 385,
+    "v": 387,
     "l": 11,
     "c": 0,
     "s": 0,
@@ -745,7 +745,7 @@
     "u": "https://www.instagram.com/reel/DgSiuVhKBII/"
    },
    "fb": {
-    "v": 229,
+    "v": 231,
     "l": 1,
     "c": 0,
     "s": 0,
@@ -922,7 +922,7 @@
     "u": "https://www.instagram.com/reel/DgP2S_Cy1aN/"
    },
    "fb": {
-    "v": 767,
+    "v": 770,
     "l": 9,
     "c": 0,
     "s": 0,
@@ -2018,6 +2018,13 @@
   },
   {
    "d": "2026-12-27",
+   "ig": 1,
+   "fb": 36,
+   "tk": 28,
+   "yt": 67
+  },
+  {
+   "d": "2026-12-28",
    "ig": 1,
    "fb": 36,
    "tk": 28,
