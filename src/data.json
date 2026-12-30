@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 07:50",
+ "updated": "2026-12-30 07:41",
  "videos": [
   {
    "id": "n20261218ig24",
@@ -224,7 +224,7 @@
     "u": "https://www.instagram.com/reel/Dg2sMDqKgW2/"
    },
    "fb": {
-    "v": 246,
+    "v": 247,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -344,7 +344,7 @@
     "u": "https://www.instagram.com/reel/DgvB-i9N1cA/"
    },
    "fb": {
-    "v": 1628,
+    "v": 1630,
     "l": 3,
     "c": 0,
     "s": 0,
@@ -745,7 +745,7 @@
     "u": "https://www.instagram.com/reel/DgSiuVhKBII/"
    },
    "fb": {
-    "v": 239,
+    "v": 245,
     "l": 1,
     "c": 0,
     "s": 0,
@@ -804,7 +804,7 @@
     "u": "https://www.instagram.com/reel/DgQSgHPuKhJ/"
    },
    "fb": {
-    "v": 197,
+    "v": 198,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -922,7 +922,7 @@
     "u": "https://www.instagram.com/reel/DgP2S_Cy1aN/"
    },
    "fb": {
-    "v": 770,
+    "v": 771,
     "l": 9,
     "c": 0,
     "s": 0,
@@ -1040,7 +1040,7 @@
     "u": "https://www.instagram.com/reel/DgMZQAZSTyj/"
    },
    "fb": {
-    "v": 221,
+    "v": 222,
     "l": 0,
     "c": 0,
     "s": 0,
@@ -2032,6 +2032,13 @@
   },
   {
    "d": "2026-12-29",
+   "ig": 1,
+   "fb": 36,
+   "tk": 28,
+   "yt": 67
+  },
+  {
+   "d": "2026-12-30",
    "ig": 1,
    "fb": 36,
    "tk": 28,
